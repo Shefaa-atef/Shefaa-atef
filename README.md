@@ -1,794 +1,134 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:4D326B,35:6C4C90,70:B77BC6,100:F7B4F9&text=Shefa%20Atef&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=Frontend%20Developer%20%7C%20Mobile%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=59&descSize=18"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=21&duration=2600&pause=800&color=8970A6&center=true&vCenter=true&width=850&lines=I+design+it.+I+code+it.+I+make+it+move.;React+%E2%80%A2+Flutter+%E2%80%A2+Three.js+%E2%80%A2+Figma;Creative+interfaces+with+actual+personality;Building+things+I+wish+already+existed"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FRONTEND-6C4C90?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/MOBILE-8970A6?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/UI%20%2F%20UX-EFA9F2?style=for-the-badge&logo=figma&logoColor=5A3E70"/>
-<img src="https://img.shields.io/badge/CREATIVE%20DEV-B77BC6?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://shefaa-atef.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-4D326B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/shefa-atef/">
-<img src="https://img.shields.io/badge/LINKEDIN-8970A6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.behance.net/shefaalhindi">
-<img src="https://img.shields.io/badge/BEHANCE-F7B4F9?style=for-the-badge&logo=behance&logoColor=5A3E70"/>
-</a>
-
-<br/><br/>
-
-🌸　✦　♡　✦　🌷　✦　♡　✦　🎀　✦　♡　✦　🌷　✦　♡　✦　🌸
-
-<br/><br/>
-
-<strong>「 code × design × interaction 」</strong>
-
-<br/><br/>
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B4F9,50:8970A6,100:6C4C90"/>
-
-<br/><br/>
-
-<h2>🌷 ˚₊‧ ABOUT ME ‧₊˚ 🌷</h2>
-
-<sub>developer brain · designer eyes · questionable amount of tabs open</sub>
-
-<br/><br/>
-
-</div>
-
-<table>
-<tr>
-
-<td width="55%" valign="top">
-
-<h3>♡ hi, i'm Shefa</h3>
-
-<p>
-I'm a <strong>Frontend &amp; Mobile Developer</strong> with a
-<strong>UI/UX design background</strong>.
-</p>
-
-<p>
-I like projects where design isn't something added after development.
-I want the interface, motion, interactions and code to feel like
-<strong>one product</strong>.
-</p>
-
-<br/>
-
-<p>🌸 <strong>Frontend</strong> → React, JavaScript, TypeScript</p>
-<p>💜 <strong>Mobile</strong> → Flutter</p>
-<p>🎀 <strong>Design</strong> → Figma, UI/UX, prototyping</p>
-<p>✨ <strong>Creative Dev</strong> → Three.js, motion, interactive experiences</p>
-<p>🌷 <strong>Data / Backend</strong> → Firebase, Supabase, REST APIs</p>
-<p>🌙 <strong>Special interest</strong> → Arabic RTL / English LTR experiences</p>
-
-</td>
-
-<td width="45%" valign="top">
-
-<h3>✦ shefa.exe</h3>
-
-<pre>
-role:
-  Frontend Developer
-  Mobile Developer
-  UI/UX Designer
-
-location:
-  Jordan
-
-likes:
-  creative interfaces
-  3D websites
-  motion
-  weird ideas
-  pretty code
-
-currently:
-  Three.js Journey
-  TypeScript
-  creative frontend
-
-status:
-  building cool stuff...
-</pre>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-🌸　♡　✦　♡　🌷　♡　✦　♡　🌸
-
-<br/><br/>
-
-<i>
-I don't want websites to just work.<br/>
-I want them to feel like somebody actually designed them.
-</i>
-
-<br/><br/>
-
-<strong>pixels → components → interaction → experience</strong>
-
-<br/><br/>
-
-🌷　♡　✦　♡　🎀　♡　✦　♡　🌷
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                    CREATIVE STACK                     -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<br/>
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6C4C90,50:F7B4F9,100:8970A6"/>
-
-<br/><br/>
-
-<h2>🎀 ˚₊‧ CREATIVE STACK ‧₊˚ 🎀</h2>
-
-<sub>design it → build it → make it move</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FIGMA-F7B4F9?style=for-the-badge&logo=figma&logoColor=6C4C90"/>
-<img src="https://img.shields.io/badge/REACT-6C4C90?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-8970A6?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/TYPESCRIPT-F7B4F9?style=for-the-badge&logo=typescript&logoColor=6C4C90"/>
-<img src="https://img.shields.io/badge/THREE.JS-4D326B?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/HTML5-8970A6?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-F7B4F9?style=for-the-badge&logo=css3&logoColor=6C4C90"/>
-<img src="https://img.shields.io/badge/VITE-6C4C90?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/FLUTTER-8970A6?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/DART-F7B4F9?style=for-the-badge&logo=dart&logoColor=6C4C90"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/FIREBASE-4D326B?style=for-the-badge&logo=firebase&logoColor=white"/>
-<img src="https://img.shields.io/badge/SUPABASE-8970A6?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/GITHUB-F7B4F9?style=for-the-badge&logo=github&logoColor=6C4C90"/>
-<img src="https://img.shields.io/badge/VS%20CODE-6C4C90?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-<br/><br/>
-
-<code>UI/UX</code>
-　♡　 <code>Frontend</code>
-　♡　 <code>Mobile</code>
-　♡　 <code>3D Web</code>
-　♡　 <code>RTL / LTR</code>
-
-<br/><br/>
-
-🌸　✦　♡　✦　🌷　✦　🎀　✦　🌷　✦　♡　✦　🌸
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                   PROJECT UNIVERSE                    -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<br/>
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B4F9,50:8970A6,100:6C4C90"/>
-
-<br/><br/>
-
-<h2>✦ PROJECT UNIVERSE ✦</h2>
-
-<sub>things I designed, coded and got slightly too attached to</sub>
-
-<br/><br/>
-
-</div>
-
-<table>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<h2>🕸️</h2>
-
-<h3>SPIDERFOLIO</h3>
-
-<sub>portfolio × storytelling × interaction</sub>
-
-<br/><br/>
-
-</div>
-
-<p>
-A creative interactive portfolio where frontend development,
-motion and custom visual design all collide.
-</p>
+<a href="https://shefaa-atef.github.io/Portfolio/"><img src="assets/hero.gif" width="100%" alt="Shefa Atef, Design Engineer. I design what I build. I build what I imagine. AI Engineering Intern at Deloitte."></a>
 
 <p align="center">
-<strong>React · JavaScript · Figma · Motion</strong>
+  <a href="#about"><img src="assets/ui/nav-about.png" height="50" alt="About"></a>
+  <a href="#projects"><img src="assets/ui/nav-projects.png" height="50" alt="Projects"></a>
+  <a href="#powers"><img src="assets/ui/nav-powers.png" height="50" alt="Powers"></a>
+  <a href="#designs"><img src="assets/ui/nav-designs.png" height="50" alt="Designs"></a>
+  <a href="#contact"><img src="assets/ui/nav-contact.png" height="50" alt="Contact"></a>
 </p>
 
-<br/>
+<a name="about"></a>
+<img src="assets/ui/sec-about.png" width="100%" alt="01 Origin story">
 
-<div align="center">
+<table>
+<tr>
+<td width="36%" valign="top"><img src="assets/ui/avatar.webp" width="100%" alt="Comic cover of Shefa as a super programmer hero, with a 2026 update sticker that says Design Engineer"></td>
+<td valign="top">
 
-<a href="https://shefaa-atef.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/LIVE-6C4C90?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+### Hi, I'm Shefa.
 
-<a href="https://github.com/Shefaa-atef/Portfolio">
-<img src="https://img.shields.io/badge/SOURCE-F7B4F9?style=for-the-badge&logo=github&logoColor=6C4C90"/>
-</a>
+I'm a **Design Engineer**. I design products and I build them, from the first Figma frame to the AI feature behind it.
 
-</div>
+Right now I'm an **AI Engineering Intern at Deloitte**. At **Quark Software** I designed most of the UCAN Team app and built a large part of it, designed the Manara store, wrote BRDs and met with clients.
+
+- Ranked **#1** in my Computer Science class at **Hashemite University**
+- Shipped **4 apps** to Google Play and the Microsoft Store
+- Built **Absher** and **Ezwitti** at the **Namkun AI Hackathon 2026**
+- Trained in AI at **Samsung Innovation Campus**
+- I work in Arabic and English, and design right to left first
+
+<p dir="rtl"><b>أصمّم ما أبنيه، وأبني ما أتخيّله.</b></p>
 
 </td>
+</tr>
+</table>
 
-<td width="50%" valign="top">
+<img src="assets/ui/stats.png" width="100%" alt="#1 in my CS class at Hashemite University. 4 apps live on Google Play and the Microsoft Store. 250+ downloads across Zaid and Tamrat. 2 products built at the Namkun AI Hackathon 2026.">
 
-<div align="center">
+<a name="projects"></a>
+<img src="assets/ui/sec-projects.png" width="100%" alt="02 Featured issues">
 
-<h2>🫒</h2>
-
-<h3>PALESTINE 3D</h3>
-
-<sub>culture × symbolism × 3D web</sub>
-
-<br/><br/>
-
-</div>
-
-<p>
-An interactive Three.js experience built around symbolic
-Palestinian objects inside a 3D environment.
+<a href="https://shefaa-atef.github.io/absher/"><img src="assets/cards/absher.gif" width="100%" alt="Absher (أبشر): families share real bills, and people pay them directly at the source. Namkun AI Hackathon 2026."></a>
+<p align="center">
+  <a href="https://shefaa-atef.github.io/absher/"><img src="assets/ui/b-live.png" height="42" alt="Live site"></a>
+  <a href="https://github.com/Shefaa-atef/absher"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+  <br><sub>Built with my team at the Namkun AI Hackathon 2026</sub>
 </p>
+
+<a href="https://namkun-ezwitti-demo.vercel.app/"><img src="assets/cards/ezwitti.gif" width="100%" alt="Ezwitti (عزوتي): a pay-it-forward meal wall for restaurants. A host pays for a meal, and a guest redeems it with a one-time QR code."></a>
+<p align="center">
+  <a href="https://namkun-ezwitti-demo.vercel.app/"><img src="assets/ui/b-demo.png" height="42" alt="Web demo"></a>
+  <a href="https://github.com/Shefaa-atef/ezwitti"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7535659292788408320/"><img src="assets/ui/b-post.png" height="42" alt="LinkedIn post"></a>
+  <br><sub>Built with my team at the Namkun AI Hackathon 2026, for a real restaurant in downtown Amman</sub>
+</p>
+
+<a href="https://apps.microsoft.com/detail/9n9kqktcc9cf"><img src="assets/cards/naqra.gif" width="100%" alt="Naqra (نقرة): a quiet Windows companion for dhikr, prayer countdowns and gentle reminders. On the Microsoft Store."></a>
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9n9kqktcc9cf"><img src="assets/ui/b-store.png" height="42" alt="Microsoft Store"></a>
+  <a href="https://shefaa-atef.github.io/naqra-website/"><img src="assets/ui/b-site.png" height="42" alt="Website"></a>
+  <a href="https://github.com/Shefaa-atef/naqra-website"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+</p>
+
+<a href="https://shefaa-atef.github.io/mansaf-rush/"><img src="assets/cards/mansaf.gif" width="100%" alt="Mansaf Rush: a 3D Jordanian food game. Scoop, roll and eat your mansaf before the boys finish the platter."></a>
+<p align="center">
+  <a href="https://shefaa-atef.github.io/mansaf-rush/"><img src="assets/ui/b-live.png" height="42" alt="Play it live"></a>
+  <a href="https://shefa-atef.itch.io/mansaf-rush"><img src="assets/ui/b-itch.png" height="42" alt="itch.io"></a>
+  <a href="https://github.com/Shefaa-atef/mansaf-rush"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+</p>
+
+<a href="https://github.com/Shefaa-atef/ai-security-compliance-analyst"><img src="assets/cards/analyst.gif" width="100%" alt="AI Security and Compliance Analyst: reviews AI use cases against 8 governance requirements, links every finding to evidence, and keeps a human in the loop. English and Arabic."></a>
+<p align="center">
+  <a href="https://github.com/Shefaa-atef/ai-security-compliance-analyst"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+</p>
+
+<a href="https://ecopals.org"><img src="assets/cards/ecopals.gif" width="100%" alt="EcoPals: turns eco actions into challenges, rewards, rankings and a virtual pet. My graduation project, on Google Play."></a>
+<p align="center">
+  <a href="https://ecopals.org"><img src="assets/ui/b-site.png" height="42" alt="Website"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ecopals.greenverse"><img src="assets/ui/b-play.png" height="42" alt="Google Play"></a>
+  <a href="https://github.com/Shefaa-atef/ecopals-web"><img src="assets/ui/b-code.png" height="42" alt="Code"></a>
+</p>
+
+<img src="assets/ui/sec-more.png" width="100%" alt="More issues">
 
 <p align="center">
-<strong>React · TypeScript · Three.js</strong>
+  <a href="https://play.google.com/store/apps/details?id=com.shefaa.tamrat"><img src="assets/more/tamrat.jpg" width="32%" alt="Tamrat (تمرات): a smart fasting companion. Google Play, 100+ downloads."></a>
+  <a href="https://play.google.com/store/apps/details?id=com.zaid.quran"><img src="assets/more/zaid.gif" width="32%" alt="Zaid (زيد): search and insert Quran verses in any app. Google Play, 150+ downloads."></a>
+  <a href="https://shefaa-atef.github.io/palestine/"><img src="assets/more/palestine.jpg" width="32%" alt="Fragments of Palestine: a 3D web experience. Five objects, one story."></a>
 </p>
+<p align="center"><sub>
+  <b>Tamrat</b> · <a href="https://play.google.com/store/apps/details?id=com.shefaa.tamrat">Google Play</a> · <a href="https://shefaa-atef.github.io/tamrat_web/">Website</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>Zaid</b> · <a href="https://play.google.com/store/apps/details?id=com.zaid.quran">Google Play</a> · <a href="https://shefaa-atef.github.io/zaid-web/">Website</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>Palestine 3D</b> · <a href="https://shefaa-atef.github.io/palestine/">Live</a> · <a href="https://github.com/Shefaa-atef/palestine">Code</a>
+</sub></p>
 
-<br/>
+<a name="powers"></a>
+<img src="assets/ui/sec-powers.png" width="100%" alt="03 Superpowers">
 
-<div align="center">
-
-<a href="https://shefaa-atef.github.io/palestine/">
-<img src="https://img.shields.io/badge/LIVE-8970A6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Shefaa-atef/palestine">
-<img src="https://img.shields.io/badge/SOURCE-F7B4F9?style=for-the-badge&logo=github&logoColor=6C4C90"/>
-</a>
-
-</div>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<h2>🌱</h2>
-
-<h3>ECOPALS</h3>
-
-<sub>sustainability × community × gamification</sub>
-
-<br/><br/>
-
-</div>
-
-<p>
-A bilingual sustainability platform that turns environmental
-actions into challenges, rewards, community interaction and
-measurable impact.
-</p>
+<img src="assets/ui/powers.webp" width="100%" alt="Design: Figma, UI/UX, design systems, prototyping, branding, Illustrator, Photoshop, Premiere, Blender. Engineering: React, TypeScript, Three.js, Node and Express, FastAPI, Supabase, Firebase, SQL, Git. AI: Python, LLM APIs, Gemini, agents, evaluation, guardrails, CNNs, Streamlit.">
 
 <p align="center">
-<strong>Flutter · Firebase · React · Three.js</strong>
+  <img src="https://skillicons.dev/icons?i=figma,ai,ps,pr,blender,react,ts,threejs,nodejs,express,fastapi,supabase,firebase,python,git&perline=15" alt="Figma, Illustrator, Photoshop, Premiere, Blender, React, TypeScript, Three.js, Node.js, Express, FastAPI, Supabase, Firebase, Python, Git">
 </p>
 
-<br/>
+<a name="designs"></a>
+<img src="assets/ui/sec-designs.png" width="100%" alt="04 Design wall">
 
-<div align="center">
-
-<a href="https://ecopals.org">
-<img src="https://img.shields.io/badge/LIVE%20WEB-6C4C90?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://play.google.com/store/apps/details?id=com.ecopals.greenverse">
-<img src="https://img.shields.io/badge/GOOGLE%20PLAY-8970A6?style=for-the-badge&logo=googleplay&logoColor=white"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Shefaa-atef/ecopals-web">
-<img src="https://img.shields.io/badge/SOURCE-F7B4F9?style=for-the-badge&logo=github&logoColor=6C4C90"/>
-</a>
-
-</div>
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<h2>🌙</h2>
-
-<h3>TAMRAT</h3>
-
-<sub>faith × planning × smart experience</sub>
-
-<br/><br/>
-
-</div>
-
-<p>
-A smart fasting companion designed to help users plan,
-organize and track obligatory and voluntary fasting.
+<a href="https://www.behance.net/shefaalhindi"><img src="assets/ui/wall.webp" width="100%" alt="A wall of my graphic design work: brand identities for Tamrat, Manara, Qubba, Theatre Without Stop and Arabi Mind; Arabic infographics; digital art; and social media posts."></a>
+<p align="center">
+  <a href="https://www.behance.net/shefaalhindi"><img src="assets/ui/c-behance.png" height="50" alt="See more on Behance"></a>
 </p>
+
+<img src="assets/ui/sec-activity.png" width="100%" alt="05 Battle log">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shefaa-atef/Shefaa-atef/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shefaa-atef/Shefaa-atef/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/Shefaa-atef/Shefaa-atef/output/snake-dark.svg" width="100%" alt="My contribution graph, eaten by a pink snake">
+</picture>
+
+<a name="contact"></a>
+<img src="assets/ui/sec-contact.png" width="100%" alt="06 Send a signal">
 
 <p align="center">
-<strong>Flutter · Supabase · React · TypeScript</strong>
+  <a href="https://shefaa-atef.github.io/Portfolio/"><img src="assets/ui/c-portfolio.png" height="50" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/shefa-atef/"><img src="assets/ui/c-linkedin.png" height="50" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/shefaalhindi"><img src="assets/ui/c-behance.png" height="50" alt="Behance"></a>
+  <a href="mailto:shefaalhendi@gmail.com"><img src="assets/ui/c-email.png" height="50" alt="Email me"></a>
+  <a href="https://shefa-atef.itch.io/mansaf-rush"><img src="assets/ui/c-itch.png" height="50" alt="itch.io"></a>
 </p>
 
-<br/>
-
-<div align="center">
-
-<a href="https://shefaa-atef.github.io/tamrat_web/">
-<img src="https://img.shields.io/badge/LIVE%20WEB-6C4C90?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://play.google.com/store/apps/details?id=com.shefaa.tamrat">
-<img src="https://img.shields.io/badge/GOOGLE%20PLAY-8970A6?style=for-the-badge&logo=googleplay&logoColor=white"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Shefaa-atef/tamrat_web">
-<img src="https://img.shields.io/badge/SOURCE-F7B4F9?style=for-the-badge&logo=github&logoColor=6C4C90"/>
-</a>
-
-</div>
-
-</td>
-
-</tr>
-
-</table>
-
-<div align="center">
-
-<br/><br/>
-
-🌸　♡　✦　♡　🌷　♡　✦　♡　🎀　♡　✦　♡　🌷　♡　✦　♡　🌸
-
-<br/><br/>
-
-<strong>
-I like projects that are slightly unnecessary,
-highly interactive and visually dramatic.
-</strong>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                    HOW I BUILD                        -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6C4C90,50:B77BC6,100:F7B4F9"/>
-
-<br/><br/>
-
-<h2>💜 HOW MY BRAIN WORKS 💜</h2>
-
-<sub>approximately</sub>
-
-<br/><br/>
-
-<table>
-
-<tr>
-
-<td width="20%" align="center">
-
-<h2>01</h2>
-
-🌷
-
-<br/><br/>
-
-<strong>IDEA</strong>
-
-<br/><br/>
-
-<sub>
-probably weird
-</sub>
-
-</td>
-
-<td width="20%" align="center">
-
-<h2>02</h2>
-
-🎀
-
-<br/><br/>
-
-<strong>DESIGN</strong>
-
-<br/><br/>
-
-<sub>
-Figma gets involved
-</sub>
-
-</td>
-
-<td width="20%" align="center">
-
-<h2>03</h2>
-
-💻
-
-<br/><br/>
-
-<strong>BUILD</strong>
-
-<br/><br/>
-
-<sub>
-components everywhere
-</sub>
-
-</td>
-
-<td width="20%" align="center">
-
-<h2>04</h2>
-
-✨
-
-<br/><br/>
-
-<strong>MOVE</strong>
-
-<br/><br/>
-
-<sub>
-animate everything
-</sub>
-
-</td>
-
-<td width="20%" align="center">
-
-<h2>05</h2>
-
-🚀
-
-<br/><br/>
-
-<strong>SHIP</strong>
-
-<br/><br/>
-
-<sub>
-finally
-</sub>
-
-</td>
-
-</tr>
-
-</table>
-
-<br/><br/>
-
-<code>idea</code>
-　→　 <code>figma</code>
-　→　 <code>code</code>
-　→　 <code>why is that 2px off?</code>
-　→　 <code>fix</code>
-　→　 <code>ship</code>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                    GITHUB GARDEN                      -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B4F9,50:8970A6,100:6C4C90"/>
-
-<br/><br/>
-
-<h2>🌷 ˚₊‧ GITHUB GARDEN ‧₊˚ 🌷</h2>
-
-<sub>plant code · break code · fix code · repeat</sub>
-
-<br/><br/>
-
-🌱　🌷　🌱　🌸　🌱　🪻　🌱　🎀　🌱　🪻　🌱　🌸　🌱　🌷　🌱
-
-<br/><br/>
-
-<table>
-
-<tr>
-
-<td align="center">
-
-<h3>♡ repositories</h3>
-
-code experiments,
-products & chaos
-
-<br/><br/>
-
-<a href="https://github.com/Shefaa-atef?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOS-6C4C90?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td align="center">
-
-<h3>✦ profile</h3>
-
-everything I'm
-currently building
-
-<br/><br/>
-
-<a href="https://github.com/Shefaa-atef">
-<img src="https://img.shields.io/badge/VISIT%20GITHUB-8970A6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
-<br/><br/>
-
-🌱　🌸　🌱　🌷　🌱　🎀　🌱　🌷　🌱　🌸　🌱
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                    CURRENT QUEST                      -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:8970A6,50:F7B4F9,100:6C4C90"/>
-
-<br/><br/>
-
-<h2>🎮 CURRENT QUEST</h2>
-
-<sub>character development, but for developers</sub>
-
-<br/><br/>
-
-<table>
-
-<tr>
-
-<td width="33%" align="center">
-
-<h2>🌐</h2>
-
-<strong>THREE.JS</strong>
-
-<br/><br/>
-
-<sub>
-making the browser
-do unnecessary 3D things
-</sub>
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>💙</h2>
-
-<strong>TYPESCRIPT</strong>
-
-<br/><br/>
-
-<sub>
-teaching JavaScript
-some discipline
-</sub>
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>✨</h2>
-
-<strong>CREATIVE FRONTEND</strong>
-
-<br/><br/>
-
-<sub>
-less template,
-more personality
-</sub>
-
-</td>
-
-</tr>
-
-</table>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<!--                       CHAOS                           -->
-
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B4F9,50:8970A6,100:6C4C90"/>
-
-<br/><br/>
-
-<h2>🌸 VERY IMPORTANT ENGINEERING QUESTIONS 🌸</h2>
-
-<br/>
-
-<table>
-
-<tr>
-
-<td width="33%" align="center">
-
-<h2>♡</h2>
-
-<strong>Design first?</strong>
-
-<br/><br/>
-
-Usually.
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>✦</h2>
-
-<strong>Does it need animation?</strong>
-
-<br/><br/>
-
-No.
-
-<br/>
-
-<sub>Will I animate it?</sub>
-
-<br/>
-
-<strong>Yes.</strong>
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>🎀</h2>
-
-<strong>One more tiny change?</strong>
-
-<br/><br/>
-
-That's how it starts.
-
-</td>
-
-</tr>
-
-</table>
-
-<br/><br/>
-
-<code>console.log("make it prettier");</code>
-
-<br/><br/><br/>
-
-♡ ───────────── ✦ ───────────── ♡
-
-<br/><br/>
-
-<h2>💌 FIND ME AROUND THE INTERNET</h2>
-
-<br/>
-
-<a href="https://shefaa-atef.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-4D326B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/shefa-atef/">
-<img src="https://img.shields.io/badge/LINKEDIN-8970A6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.behance.net/shefaalhindi">
-<img src="https://img.shields.io/badge/BEHANCE-F7B4F9?style=for-the-badge&logo=behance&logoColor=6C4C90"/>
-</a>
-
-<a href="https://github.com/Shefaa-atef">
-<img src="https://img.shields.io/badge/GITHUB-6C4C90?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/><br/>
-
-🌸　˚₊‧　♡　˚₊‧　🌷　˚₊‧　✦　˚₊‧　🎀　˚₊‧　✦　˚₊‧　🌷　˚₊‧　♡　˚₊‧　🌸
-
-<br/><br/>
-
-<h3>code it · design it · make it yours</h3>
-
-<sub>♡ thanks for wandering into my little corner of GitHub ♡</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:F7B4F9,35:B77BC6,70:8970A6,100:4D326B"/>
-
-</div>
+<img src="assets/footer.gif" width="100%" alt="To be continued">
