@@ -24,7 +24,7 @@ Right now I'm an **AI Engineering Intern at Deloitte**. At **Quark Software** I 
 
 - Ranked **#1** in my Computer Science class at **Hashemite University**
 - Shipped **4 apps** to Google Play and the Microsoft Store
-- Built **Absher** and **Ezwitti** at the **Namkun AI Hackathon 2026**
+- Won **1st place** at the **Nahnu Hackathon**
 - Trained in AI at **Samsung Innovation Campus**
 - I work in Arabic and English, and design right to left first
 
@@ -34,7 +34,7 @@ Right now I'm an **AI Engineering Intern at Deloitte**. At **Quark Software** I 
 </tr>
 </table>
 
-<img src="assets/ui/stats.png" width="100%" alt="#1 in my CS class at Hashemite University. 4 apps live on Google Play and the Microsoft Store. 250+ downloads across Zaid and Tamrat. 2 products built at the Namkun AI Hackathon 2026.">
+<img src="assets/ui/stats.png" width="100%" alt="#1 in my CS class at Hashemite University. 4 apps live on Google Play and the Microsoft Store. 250+ downloads across Zaid and Tamrat. 1st place winner at the Nahnu Hackathon.">
 
 <a name="projects"></a>
 <img src="assets/ui/sec-projects.png" width="100%" alt="02 Featured issues">
